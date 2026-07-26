@@ -7,6 +7,7 @@
   <title>Anderson &amp; Rodrigo — 02 · 08 · 2026</title>
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { overflow-x: hidden; max-width: 100%; }
     :root {
       --cream: #F6F3EA; --parchment: #EDE7D5; --oregano: #586642;
       --oregano-mid: #7A9060; --oregano-light: #C4D4AE; --dark: #1E2217;
@@ -60,12 +61,12 @@
     .qr-wrap { margin:8px 0 4px; padding:7px; background:white; border:1px solid var(--oregano-light); border-radius:8px; }
     .qr-img { display:block; width:min(110px,26vw); height:auto; }
 
-    .copy-btn { display:flex; align-items:center; gap:5px; background:none; border:1px solid var(--oregano); border-radius:20px; color:var(--oregano); font-family:inherit; font-size:11px; font-weight:600; letter-spacing:0.03em; padding:6px 12px; cursor:pointer; width:100%; justify-content:center; transition:background 0.15s,color 0.15s; -webkit-tap-highlight-color:transparent; white-space:nowrap; }
+    .copy-btn { display:flex; align-items:center; gap:5px; background:none; border:1px solid var(--oregano); border-radius:20px; color:var(--oregano); font-family:inherit; font-size:11px; font-weight:600; letter-spacing:0.03em; padding:6px 12px; cursor:pointer; width:100%; justify-content:center; transition:background 0.15s,color 0.15s; -webkit-tap-highlight-color:transparent; }
     .copy-btn:active,.copy-btn.copied { background:var(--oregano); color:white; }
     .card-divider { display:flex; align-items:center; gap:8px; width:100%; margin:2px 0; }
     .card-divider::before,.card-divider::after { content:''; flex:1; height:1px; background:var(--border); }
     .card-divider span { font-size:10.5px; color:var(--muted); letter-spacing:0.08em; }
-    .mp-btn { display:flex; align-items:center; gap:5px; background:var(--mp-blue); border:none; border-radius:20px; color:white; font-family:inherit; font-size:11px; font-weight:600; letter-spacing:0.02em; padding:6px 12px; cursor:pointer; width:100%; justify-content:center; text-decoration:none; transition:background 0.15s; -webkit-tap-highlight-color:transparent; white-space:nowrap; }
+    .mp-btn { display:flex; align-items:center; gap:5px; background:var(--mp-blue); border:none; border-radius:20px; color:white; font-family:inherit; font-size:11px; font-weight:600; letter-spacing:0.02em; padding:6px 12px; cursor:pointer; width:100%; justify-content:center; text-decoration:none; transition:background 0.15s; -webkit-tap-highlight-color:transparent; }
     .mp-btn:hover { background:var(--mp-blue-dark); }
 
     .footer { display:flex; flex-direction:column; align-items:center; padding:48px 24px 56px; gap:14px; }
@@ -83,7 +84,7 @@
     <p class="date">02 · agosto · 2026</p>
   </header>
 
-  <div class="botanical-wrap"><svg width="260" height="36" viewBox="0 0 260 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <div class="botanical-wrap"><svg style="max-width:100%;width:260px" height="36" viewBox="0 0 260 36" fill="none" xmlns="http://www.w3.org/2000/svg">
       <path d="M130 18 Q110 10 90 14" stroke="#7A9060" stroke-width="1.2" stroke-linecap="round"/>
       <path d="M120 15 Q106 8 95 11" stroke="#7A9060" stroke-width="1" stroke-linecap="round"/>
       <path d="M108 14 Q98 9 88 13" stroke="#7A9060" stroke-width="0.9" stroke-linecap="round"/>
